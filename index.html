@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of a student developer: projects, skills, education and resume.">
+  <meta name="theme-color" content="#F5F6FF">
+  <meta property="og:title" content="Portfolio">
+  <meta property="og:description" content="Student developer portfolio: projects, skills, education and resume.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="top" id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" id="brand" aria-label="Back to top"></a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark theme">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+        </button>
+        <button class="icon-btn menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <p class="sticker" id="status"></p>
+        <h1 class="name" id="name"></h1>
+        <div class="hero-row">
+          <p class="role"><span class="mark" id="role"></span></p>
+          <p class="lede" id="tagline"></p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">See my projects</a>
+            <a class="btn" id="resume-btn" href="resume.pdf" download>Download resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="about" aria-labelledby="about-h">
+      <div class="wrap grid">
+        <div class="side"><h2 id="about-h">About</h2></div>
+        <div class="body">
+          <div class="prose" id="about-text"></div>
+          <h3 class="sub">Education</h3>
+          <p class="subnote">Release notes, latest version first.</p>
+          <ol class="log" id="edu"></ol>
+          <h3 class="sub">Leadership</h3>
+          <ol class="log" id="lead"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="skills" aria-labelledby="skills-h">
+      <div class="wrap grid">
+        <div class="side"><h2 id="skills-h">Skills</h2></div>
+        <div class="body"><div class="skill-groups" id="skills-list"></div></div>
+      </div>
+    </section>
+
+    <section class="sec sec-flush" id="projects" aria-labelledby="projects-h">
+      <div class="wrap">
+        <h2 id="projects-h" class="wide-h">Projects</h2>
+      </div>
+      <div class="projects" id="projects-list"></div>
+    </section>
+
+    <section class="sec" id="certificates" aria-labelledby="certs-h">
+      <div class="wrap">
+        <h2 id="certs-h" class="wide-h">Certificates</h2>
+        <ul class="certs" id="certs-list"></ul>
+      </div>
+    </section>
+
+    <section class="sec" id="resume" aria-labelledby="resume-h">
+      <div class="wrap grid">
+        <div class="side"><h2 id="resume-h">Resume</h2></div>
+        <div class="body resume">
+          <div class="sheet" aria-hidden="true">
+            <div class="sheet-head"></div>
+            <div class="sheet-lines"></div>
+          </div>
+          <div class="resume-copy">
+            <p class="big">Everything on this page, on one sheet of paper.</p>
+            <div class="cta">
+              <a class="btn primary" id="resume-dl" href="resume.pdf" download>Download resume (PDF)</a>
+              <a class="btn" id="resume-view" href="resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <h2 id="contact-h" class="wide-h">Let's build something.</h2>
+        <a class="mail" id="mail" href="mailto:"></a>
+        <div class="cta">
+          <button class="btn primary" id="copy" type="button">Copy email</button>
+          <a class="btn" id="tel" href="#">Call</a>
+          <a class="btn" id="gh" href="#" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" id="li" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="where" id="where"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <p id="copyright"></p>
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
