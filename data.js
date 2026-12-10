@@ -53,6 +53,7 @@ window.PORTFOLIO = {
     },
     {
       name: "MeetMind",
+      image: "images/meetmind.jpg",
       year: "2026",
       summary: "A meeting memory and decision tracker. Upload a transcript and Gemini AI pulls out the decisions and action items so nothing is forgotten.",
       tags: ["React 19", "TypeScript", "Express", "Gemini API", "Tailwind CSS"],
@@ -61,6 +62,7 @@ window.PORTFOLIO = {
     },
     {
       name: "IPL Ticket Booking",
+      image: "images/ipl-ticket-booking.jpg",
       year: "",
       summary: "A web app for booking IPL match tickets.",                       // EDIT: describe what it does and the tech used
       tags: ["Web app"],
@@ -69,6 +71,7 @@ window.PORTFOLIO = {
     },
     {
       name: "Donation Management System",
+      image: "images/donation-management.jpg",
       year: "",
       summary: "A system to record donations and manage donors in one place.",   // EDIT
       tags: ["Management system"],
@@ -77,6 +80,7 @@ window.PORTFOLIO = {
     },
     {
       name: "Doctor Appointment",
+      image: "images/doctor-appointment.jpg",
       year: "",
       summary: "A web app for booking doctor appointments.",                     // EDIT
       tags: ["Web app"],
@@ -84,21 +88,14 @@ window.PORTFOLIO = {
       live: ""
     },
     {
-      name: "UI Design in Google Stitch",
+      name: "3D Shape in Tinkercad",
+      image: "images/tinkercad-3d-shape.jpg",
       year: "",
-      summary: "App screens designed with Google Stitch: a login screen, a dashboard and a management screen with consistent colours and typography.",
-      tags: ["UI/UX", "Google Stitch"],
+      summary: "A 3D shape modelled in Autodesk Tinkercad. The design project is linked from the button.",   // EDIT: say what the shape is
+      tags: ["Tinkercad", "3D design"],
       github: "",
       live: "https://stitch.google.com/projects/17511139470284954933",
       liveLabel: "View design"
-    },
-    {
-      name: "3D Shape in Tinkercad",
-      year: "",
-      summary: "A 3D model designed in Autodesk Tinkercad.",
-      tags: ["Tinkercad", "3D design"],
-      github: "",
-      live: ""
     }
   ],
 
