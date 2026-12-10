@@ -110,6 +110,8 @@ h2 { font: 700 clamp(2.4rem, 6vw, 4.2rem)/1 var(--display); font-variation-setti
 .proj .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 2.5fr); gap: clamp(20px, 3vw, 48px); padding-top: clamp(32px, 5vw, 56px); padding-bottom: clamp(32px, 5vw, 56px); align-items: start; }
 .proj h3 { font: 700 clamp(2rem, 4.4vw, 3.6rem)/0.98 var(--display); overflow-wrap: anywhere; letter-spacing: -0.02em; font-variation-settings: "wdth" 85; transition: font-variation-settings 0.25s ease; }
 .proj:hover h3, .proj:focus-within h3 { font-variation-settings: "wdth" 100; }
+.proj-img { display: block; width: 100%; height: auto; border: 2px solid var(--edge); border-radius: 12px; margin-bottom: 18px; box-shadow: 5px 5px 0 var(--edge); }
+.proj:hover .proj-img, .proj:focus-within .proj-img { border-color: #fff; box-shadow: 5px 5px 0 #fff; }
 .proj .yr { display: block; margin-top: 10px; font-weight: 600; opacity: 0.8; }
 .proj .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .proj .acts { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }

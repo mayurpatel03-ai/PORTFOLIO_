@@ -35,13 +35,22 @@ window.PORTFOLIO = {
   skills: [
     { group: "Core",           items: ["Python", "Data Structures & Algorithms", "AIML fundamentals"] },
     { group: "Frontend",       items: ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"] },
-    { group: "Backend and AI", items: ["Node.js", "Express", "Google Gemini API"] },
+    { group: "Backend and AI", items: ["Node.js", "Express", "Supabase", "Google Gemini API"] },
     { group: "Design and Media", items: ["UI/UX design", "Tinkercad 3D modelling", "Videography", "Video editing"] },
     { group: "Security",       items: ["Cyber security basics"] },
     { group: "Tools",          items: ["Git", "GitHub", "VS Code", "Vercel"] }
   ],
 
   projects: [
+    {
+      name: "DueWise",
+      year: "2026",
+      summary: "An AI-powered assignment deadline planner for students. Track assignments, weekly workload and progress, and get study recommendations from Gemini AI.",
+      tags: ["React", "TypeScript", "Supabase", "Gemini AI"],
+      image: "images/duewise.jpg",
+      github: "https://github.com/mayurpatel03-ai/duewise",
+      live: "https://duewise-six.vercel.app/"
+    },
     {
       name: "MeetMind",
       year: "2026",

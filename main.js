@@ -38,7 +38,7 @@
     if (p.github) acts += '<a class="btn" href="' + esc(p.github) + '" target="_blank" rel="noopener">View code</a>';
     if (p.live) acts += '<a class="btn" href="' + esc(p.live) + '" target="_blank" rel="noopener">' + esc(p.liveLabel || "Live demo") + '</a>';
     return '<article class="proj"><div class="wrap"><div><h3>' + esc(p.name) + '</h3>' + (p.year ? '<span class="yr">' + esc(p.year) + "</span>" : "") + "</div>" +
-      '<div><p>' + esc(p.summary) + '</p><div class="tags">' + p.tags.map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") + '</div></div><div class="acts">' + acts + "</div></div></article>";
+      '<div>' + (p.image ? '<img class="proj-img" src="' + esc(p.image) + '" alt="Screenshot of ' + esc(p.name) + '" loading="lazy">' : "") + '<p>' + esc(p.summary) + '</p><div class="tags">' + p.tags.map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") + '</div></div><div class="acts">' + acts + "</div></div></article>";
   }).join("");
   $("#mail").textContent = P.email;
   $("#mail").setAttribute("href", "mailto:" + P.email);
